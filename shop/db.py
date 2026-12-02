@@ -14,6 +14,10 @@ CREATE TABLE IF NOT EXISTS order_items (
     unit_price_cents INTEGER NOT NULL,
     quantity INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS discount_codes (
+    code TEXT PRIMARY KEY,
+    percent_off INTEGER NOT NULL
+);
 """
 
 
